@@ -1,0 +1,6 @@
+{
+  "name": "Digital Smart Attendance Analytics Dashboard",
+  "description": "A premium fully responsive modern analytics dashboard with real-time tracking, live stats, student registries, and interactive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
